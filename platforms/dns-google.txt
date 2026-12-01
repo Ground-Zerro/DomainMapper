@@ -244,6 +244,7 @@ gemini.google
 gemini.google.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+gemma.ai
 generativelanguage.googleapis.com
 gerritcodereview.com
 get.app

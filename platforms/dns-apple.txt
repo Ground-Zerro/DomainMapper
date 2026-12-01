@@ -106,6 +106,7 @@ apple-pay.wang
 apple-store.net
 apple-store.wang
 apple-studies.com
+apple-support.akadns.net
 apple-tv-plus-press.apple.com
 apple-usa.net
 apple-watch.com.ru
@@ -136,6 +137,7 @@ apple.com.cn
 apple.com.co
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -733,6 +735,7 @@ casquemonsterbeats.com
 casquemonsterbeatsbydre2013.com
 casquesbeatsaudio.com
 cdn-apple.com
+cdn-apple.com.akadns.net
 cdn.apple-cloudkit.com
 cdn.apple-mapkit.com
 cdn.apple.com.c.footprint.net
@@ -1048,6 +1051,8 @@ icloud-isupport.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -1278,6 +1283,7 @@ lojaiphone.com.br
 lookup-api.apple.com
 lovebeatsdr.com
 lovemarca.com
+ls-apple.com.akadns.net
 ls.apple.com
 luckyissue.com
 lyzsxx.com
@@ -1457,6 +1463,7 @@ onlyiphone5case.com
 onsalekey.com
 onsaletrend.com
 ontology.health.apple.com
+origin-apple.com.akadns.net
 osxapps.itunes.apple.com
 outletbeatsshop.com
 overapple.com
