@@ -25,7 +25,11 @@ ai.google
 ai.google.dev
 ai.googleapis.com
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
@@ -43,6 +47,7 @@ androidify.com
 angulardart.org
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 api.ai
 apigee.com
 app-ads-services.com
@@ -235,6 +240,7 @@ foofle.com
 froogle.com
 fuchsia.dev
 g-tun.com
+g.ai
 g.co
 g.dev
 g.page
@@ -759,6 +765,7 @@ waze.com
 web.app
 web.dev
 webappfieldguide.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webmproject.org
 webpkgcache.com
@@ -786,6 +793,7 @@ xn--ngstr-lra8j.com
 xn--p8j9a0d9c9a.xn--q9jyb4c
 xplr.co
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube.ae
 youtube.al
